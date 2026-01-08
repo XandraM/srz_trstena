@@ -1,16 +1,55 @@
-header {
+.header-container {
   background-image: url(../img/background-header.jpg);
-  border-image: initial;
-  image-rendering: auto;
+  /*border-image: ;*/
+  background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: cover;
-  padding: 15px;
+  background-position: center;
+  height: 16vh;
   display: block;
   border-radius: 8px;
-  background-filter: blur(5px);
 }
 
 .mo_srz_trstena {
-  block-size: 200px;
-  clip-path: circle(50%);
+  height: 16vh;
+  clip-path: circle(40%);
+}
+
+#navbar {
+  background-color: #59acec;
+  position: fixed;
+  top: 16vh;
+  width: 100%;
+  transition: top 0.3s;
+}
+
+#navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  text-decoration: none;
+}
+
+#navbar a:hover {
+  background-color: #ddd;
+  color: #59acec;
+}
+
+.footer {
+  background-color: #59acec;
+  position: static;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+}
+.footer p {
+  color: #ddd;
+}
+.footer hr {
+  line-color: #0066b6;
+  margin-left: 15px;
+  margin-right: 15px;
 }
