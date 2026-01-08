@@ -1,0 +1,16 @@
+header {
+  background-image: url(../img/background-header.jpg);
+  border-image: initial;
+  image-rendering: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 15px;
+  display: block;
+  border-radius: 8px;
+  background-filter: blur(5px);
+}
+
+.mo_srz_trstena {
+  block-size: 200px;
+  clip-path: circle(50%);
+}
