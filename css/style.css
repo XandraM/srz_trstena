@@ -3,20 +3,39 @@ html {
 }
 
 .header-container {
-  background-image: url(../img/background-header.jpg);
-  /*border-image: ;*/
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  position: relative;
   height: 16vh;
   display: block;
   border-radius: 8px;
+  overflow: hidden;
+}
+
+.header-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../img/background-header.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  filter: blur(2px);
+  transform: scale(1.1);
+  z-index: 0;
+}
+
+.header-container > * {
+  position: relative;
+  z-index: 1;
+  color: white;
 }
 
 .mo_srz_trstena {
-  height: 16vh;
-  clip-path: circle(40%);
+  height: 12vh;
+  clip-path: circle(50%);
+  text-align: left;
+  top: 2vh;
+  left: 2vh;
 }
 
 .navbar {
@@ -24,7 +43,8 @@ html {
   position: fixed;
   top: 16vh;
   width: 100%;
-  transition: top 0.3s;
+  z-index: 1000;
+  transition: top 0.3s ease;
 }
 
 .navbar a {
